@@ -138,6 +138,8 @@ if __name__ == '__main__':
 
     ax = plt.axes()
     ax.set_aspect('equal')
+    ax.set_xlabel('X (in)')
+    ax.set_ylabel('Y (in)')
     ax.scatter(X[ind], Y[ind], color='red')
     plt.show()
 
@@ -145,14 +147,14 @@ if __name__ == '__main__':
     eff_height = get_effective_height(x, 1000)
     eff_width = get_effective_width(y, 1000)
 
-    ax1.set_ylim(bottom=0, top=np.max(eff_height))
-    ax1.set_xlabel('X')
+    ax1.set_ylim(bottom=0, top=np.max(eff_height)*1.1)
+    ax1.set_xlabel('X (in)')
     ax1.set_ylabel('Eff Height')
     ax1.plot(x, eff_height)
 
-    ax2.set_ylim(bottom=0, top=np.max(eff_width))
-    ax2.set_xlabel('Y')
-    ax2.set_ylabel('Eff Width')
+    ax2.set_ylim(bottom=0, top=np.max(eff_width)*1.1)
+    ax2.set_xlabel('Y (in)')
+    ax2.set_ylabel('Eff Width (in)')
     ax2.plot(y, eff_width)
 
     plt.show()
@@ -161,14 +163,14 @@ if __name__ == '__main__':
     eff_height = get_effective_height(x, 1000, absolute=True)
     eff_width = get_effective_width(y, 1000, absolute=True)
 
-    ax1.set_ylim(bottom=0, top=np.max(eff_height))
-    ax1.set_xlabel('X')
-    ax1.set_ylabel('Eff Height')
+    ax1.set_ylim(bottom=0, top=np.max(eff_height)*1.1)
+    ax1.set_xlabel('X (in)')
+    ax1.set_ylabel('Absolute Height (in)')
     ax1.plot(x, eff_height)
 
-    ax2.set_ylim(bottom=0, top=np.max(eff_width))
-    ax2.set_xlabel('Y')
-    ax2.set_ylabel('Eff Width')
+    ax2.set_ylim(bottom=0, top=np.max(eff_width)*1.1)
+    ax2.set_xlabel('Y (in)')
+    ax2.set_ylabel('Absolute Width (in)')
     ax2.plot(y, eff_width)
 
     plt.show()
