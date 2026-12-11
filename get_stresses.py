@@ -287,6 +287,8 @@ if __name__ == '__main__':
     plt.title('Wind Moment')
     plt.show()
 
+    plt.plot(live_min_balt_normal - live_min_asce_normal)
+    plt.show()
 
     load_dict_balt_min = {
         'title': 'Baltimore 1908 Loading (N-S joists, Cantilever)',
